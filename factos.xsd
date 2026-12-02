@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="factos">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="pais" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="pais">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="nome"/>
+				<xs:element ref="capital"/>
+				<xs:element ref="area"/>
+				<xs:element ref="moeda"/>
+				<xs:element ref="populacao"/>
+				<xs:element ref="dominio"/>
+				<xs:element ref="crescimentoPopulacao"/>
+				<xs:element ref="cidadesFamosas"/>
+				<xs:element ref="idiomasOf"/>
+			</xs:sequence>
+			<xs:attribute name="iso" type="xs:string" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nome" type="xs:string"/>
+	
+	<xs:element name="capital" type="xs:string"/>
+	
+	<xs:element name="area" type="xs:string"/>
+	
+	<xs:element name="moeda" type="xs:string"/>
+	
+	<xs:element name="populacao" type="xs:string"/>
+	
+	<xs:element name="dominio" type="xs:string"/>
+	
+	<xs:element name="crescimentoPopulacao" type="xs:string"/>
+	
+	<xs:element name="cidadesFamosas" type="xs:string"/>
+	
+	<xs:element name="idiomasOf" type="xs:string"/>
+</xs:schema>

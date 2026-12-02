@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE paises SYSTEM "paises.dtd">
+<paises xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="paises.xsd">
+     <pais iso="VE">
+          <nome>Venezuela</nome>
+          <presidente>Vice President of Venezuela</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/125px-Flag_of_Venezuela.svg.png</bandeira>
+          <hino>Gloria al Bravo Pueblo</hino>
+     </pais>
+     <pais iso="US">
+          <nome>United States</nome>
+          <presidente>Joe Biden</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg/125px-Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg.png</bandeira>
+          <hino>The Star-Spangled Banner</hino>
+     </pais>
+     <pais iso="CN">
+          <nome>China</nome>
+          <presidente>N/A</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/125px-Flag_of_the_People%27s_Republic_of_China.svg.png</bandeira>
+          <hino>March of the Volunteers</hino>
+     </pais>
+     <pais iso="ES">
+          <nome>Spain</nome>
+          <presidente>N/A</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bandera_de_Espa%C3%B1a.svg/125px-Bandera_de_Espa%C3%B1a.svg.png</bandeira>
+          <hino>Marcha Real</hino>
+     </pais>
+     <pais iso="PT">
+          <nome>Portugal</nome>
+          <presidente>Marcelo Rebelo de Sousa</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/125px-Flag_of_Portugal.svg.png</bandeira>
+          <hino>A Portuguesa</hino>
+     </pais>
+     <pais iso="SE">
+          <nome>Sweden</nome>
+          <presidente>N/A</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/4/4c/Flag_of_Sweden.svg/125px-Flag_of_Sweden.svg.png</bandeira>
+          <hino>Du gamla, du fria</hino>
+     </pais>
+     <pais iso="CO">
+          <nome>Colombia</nome>
+          <presidente>Gustavo Petro</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/125px-Flag_of_Colombia.svg.png</bandeira>
+          <hino>National Anthem of Colombia</hino>
+     </pais>
+     <pais iso="DE">
+          <nome>Germany</nome>
+          <presidente>Chancellor of Germany</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/125px-Flag_of_Germany.svg.png</bandeira>
+          <hino>Das Lied der Deutschen</hino>
+     </pais>
+     <pais iso="AR">
+          <nome>Argentina</nome>
+          <presidente>Javier Milei</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/125px-Flag_of_Argentina.svg.png</bandeira>
+          <hino>Argentine National Anthem</hino>
+     </pais>
+     <pais iso="GB">
+          <nome>United Kingdom</nome>
+          <presidente>N/A</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/125px-Flag_of_the_United_Kingdom_%281-2%29.svg.png</bandeira>
+          <hino>God Save the King</hino>
+     </pais>
+     <pais iso="CL">
+          <nome>Chile</nome>
+          <presidente>Gabriel Boric</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/125px-Flag_of_Chile.svg.png</bandeira>
+          <hino>National Anthem of Chile</hino>
+     </pais>
+     <pais iso="IT">
+          <nome>Italy</nome>
+          <presidente>Sergio Mattarella</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/125px-Flag_of_Italy.svg.png</bandeira>
+          <hino>Il Canto degli Italiani</hino>
+     </pais>
+     <pais iso="BR">
+          <nome>Brazil</nome>
+          <presidente>Vice President of Brazil</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/125px-Flag_of_Brazil.svg.png</bandeira>
+          <hino>Brazilian National Anthem</hino>
+     </pais>
+     <pais iso="BR">
+          <nome>Brazil</nome>
+          <presidente>Vice President of Brazil</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/125px-Flag_of_Brazil.svg.png</bandeira>
+          <hino>Brazilian National Anthem</hino>
+     </pais>
+     <pais iso="US">
+          <nome>United States</nome>
+          <presidente>Joe Biden</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg/125px-Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg.png</bandeira>
+          <hino>The Star-Spangled Banner</hino>
+     </pais>
+     <pais iso="US">
+          <nome>United States</nome>
+          <presidente>Joe Biden</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg/125px-Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg.png</bandeira>
+          <hino>The Star-Spangled Banner</hino>
+     </pais>
+     <pais iso="BR">
+          <nome>Brazil</nome>
+          <presidente>Vice President of Brazil</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/125px-Flag_of_Brazil.svg.png</bandeira>
+          <hino>Brazilian National Anthem</hino>
+     </pais>
+     <pais iso="BR">
+          <nome>Brazil</nome>
+          <presidente>Vice President of Brazil</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/125px-Flag_of_Brazil.svg.png</bandeira>
+          <hino>Brazilian National Anthem</hino>
+     </pais>
+     <pais iso="US">
+          <nome>United States</nome>
+          <presidente>Joe Biden</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg/125px-Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg.png</bandeira>
+          <hino>The Star-Spangled Banner</hino>
+     </pais>
+     <pais iso="JM">
+          <nome>Jamaica</nome>
+          <presidente>N/A</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/125px-Flag_of_Jamaica.svg.png</bandeira>
+          <hino>Jamaica, Land We Love</hino>
+     </pais>
+     <pais iso="BR">
+          <nome>Brazil</nome>
+          <presidente>Vice President of Brazil</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/125px-Flag_of_Brazil.svg.png</bandeira>
+          <hino>Brazilian National Anthem</hino>
+     </pais>
+     <pais iso="US">
+          <nome>United States</nome>
+          <presidente>Joe Biden</presidente>
+          <bandeira>https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg/125px-Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg.png</bandeira>
+          <hino>The Star-Spangled Banner</hino>
+     </pais>
+</paises>

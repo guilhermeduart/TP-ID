@@ -1,0 +1,16 @@
+<!ELEMENT paises ( pais+ )> 
+
+<!ELEMENT pais ( nome, presidente , bandeira, hino )>
+
+<!ATTLIST pais iso CDATA #REQUIRED>
+
+<!ELEMENT nome (#PCDATA)>
+
+<!ELEMENT presidente (#PCDATA)>
+
+<!ELEMENT bandeira (#PCDATA)>
+
+<!ELEMENT hino (#PCDATA)>
+
+<!ATTLIST paises xmlns:xsi CDATA #IMPLIED>
+<!ATTLIST paises xsi:noNamespaceSchemaLocation CDATA #IMPLIED>

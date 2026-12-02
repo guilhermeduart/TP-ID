@@ -1,0 +1,26 @@
+<!ELEMENT factos ( pais+ )> 
+
+<!ELEMENT pais ( nome, capital, area, moeda, populacao, dominio, crescimentoPopulacao, cidadesFamosas, idiomasOf  )>
+
+<!ATTLIST pais iso CDATA #REQUIRED>
+
+<!ELEMENT nome (#PCDATA)>
+
+<!ELEMENT capital (#PCDATA)>
+
+<!ELEMENT area (#PCDATA)>
+
+<!ELEMENT moeda (#PCDATA)>
+
+<!ELEMENT populacao (#PCDATA)>
+
+<!ELEMENT dominio (#PCDATA)>
+
+<!ELEMENT crescimentoPopulacao (#PCDATA)>
+
+<!ELEMENT cidadesFamosas (#PCDATA)>
+
+<!ELEMENT idiomasOf (#PCDATA)>
+
+<!ATTLIST factos xmlns:xsi CDATA #IMPLIED>
+<!ATTLIST factos xsi:noNamespaceSchemaLocation CDATA #IMPLIED>

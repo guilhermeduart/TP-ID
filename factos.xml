@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE factos SYSTEM "factos.dtd">
+<factos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="factos.xsd">
+	<pais iso="PT">
+		<nome>Portugal</nome>
+		<capital>Lisbon</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>Euro (EUR)</moeda>
+		<populacao>10,302,674</populacao>
+		<dominio>.pt</dominio>
+		<crescimentoPopulacao>0.15%</crescimentoPopulacao>
+		<cidadesFamosas>LISBON (capital) 2.843 million; Porto 1.367 million</cidadesFamosas>
+		<idiomasOf>Portuguese (official), Mirandese (official - but locally used)</idiomasOf>
+	</pais>
+	<pais iso="DE">
+		<nome>Germany</nome>
+		<capital>Berlin</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>Euro (EUR)</moeda>
+		<populacao>80,159,662</populacao>
+		<dominio>.de</dominio>
+		<crescimentoPopulacao>N/A</crescimentoPopulacao>
+		<cidadesFamosas>BERLIN (capital) 3.462 million; Hamburg 1.796 million; Munich 1.364 million; Cologne 1.006 million</cidadesFamosas>
+		<idiomasOf>German</idiomasOf>
+	</pais>
+	<pais iso="US">
+		<nome>United States</nome>
+		<capital>N/A</capital>
+		<area>N/A</area>
+		<moeda>N/A</moeda>
+		<populacao>N/A</populacao>
+		<dominio>N/A</dominio>
+		<crescimentoPopulacao>N/A</crescimentoPopulacao>
+		<cidadesFamosas>N/A</cidadesFamosas>
+		<idiomasOf>N/A</idiomasOf>
+	</pais>
+	<pais iso="BR">
+		<nome>Brazil</nome>
+		<capital>Brasilia</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>211,715,973</populacao>
+		<dominio>.br</dominio>
+		<crescimentoPopulacao>0.83%</crescimentoPopulacao>
+		<cidadesFamosas>Sao Paulo 19.924 million; Rio de Janeiro 11.96 million; Belo Horizonte 5.487 million; Porto Alegre 3.933 million; Recife 3.733 million; BRASILIA (capital) 3.813 million</cidadesFamosas>
+		<idiomasOf>Portuguese (official and most widely spoken language)&lt;br/&gt;&#xD;
+&lt;br/&gt;&#xD;
+Note: less common languages include Spanish (border areas and schools), German, Italian, Japanese, English, and a large number of minor Amerindian languages</idiomasOf>
+	</pais>
+	<pais iso="SE">
+		<nome>Sweden</nome>
+		<capital>Stockholm</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>10,202,491</populacao>
+		<dominio>N/A</dominio>
+		<crescimentoPopulacao>0.18%</crescimentoPopulacao>
+		<cidadesFamosas>STOCKHOLM (capital) 1.385 million</cidadesFamosas>
+		<idiomasOf>Swedish</idiomasOf>
+	</pais>
+	<pais iso="VE">
+		<nome>Venezuela</nome>
+		<capital>Caracas</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>28,644,603</populacao>
+		<dominio>.ve</dominio>
+		<crescimentoPopulacao>1.44%</crescimentoPopulacao>
+		<cidadesFamosas>CARACAS (capital) 3.242 million; Maracaibo 2.31 million; Valencia 1.866 million; Barquisimeto 1.245 million; Maracay 1.115 million; Ciudad Guayana 799,000</cidadesFamosas>
+		<idiomasOf>Spanish (official), numerous indigenous dialects</idiomasOf>
+	</pais>
+	<pais iso="AR">
+		<nome>Argentina</nome>
+		<capital>Buenos Aires</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>45,479,118</populacao>
+		<dominio>.ar</dominio>
+		<crescimentoPopulacao>1%</crescimentoPopulacao>
+		<cidadesFamosas>BUENOS AIRES (capital) 13.528 million; Cordoba 1.556 million; Rosario 1.283 million; Mendoza 957,000; San Miguel de Tucuman 868,000; La Plata 759,000</cidadesFamosas>
+		<idiomasOf>Spanish (official), Italian, English, German, French, indigenous (Mapudungun, Quechua)</idiomasOf>
+	</pais>
+	<pais iso="CL">
+		<nome>Chile</nome>
+		<capital>N/A</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>18,186,770</populacao>
+		<dominio>.cl</dominio>
+		<crescimentoPopulacao>0.86%</crescimentoPopulacao>
+		<cidadesFamosas>SANTIAGO (capital) 6.034 million; Valparaiso 883,000; Concepcion 770,000</cidadesFamosas>
+		<idiomasOf>Spanish (official), Mapudungun, German, English</idiomasOf>
+	</pais>
+	<pais iso="GB">
+		<nome>United Kingdom</nome>
+		<capital>London</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>65,761,117</populacao>
+		<dominio>N/A</dominio>
+		<crescimentoPopulacao>0.55%</crescimentoPopulacao>
+		<cidadesFamosas>LONDON (capital) 9.005 million; Birmingham 2.272 million; Manchester 2.213 million; West Yorkshire 1.625 million; Glasgow 1.137 million; Newcastle upon Tyne 874,000</cidadesFamosas>
+		<idiomasOf>English&lt;br/&gt;&#xD;
+&lt;br/&gt;&#xD;
+note: the following are recognized regional languages: Scots (about 30% of the population of Scotland), Scottish Gaelic (about 60,000 in Scotland), Welsh (about 20% of the population of Wales), Irish (about 10% of the population of Northern Ireland), Cornish (some 2,000 to 3,000 in Cornwall)</idiomasOf>
+	</pais>
+	<pais iso="JM">
+		<nome>Jamaica</nome>
+		<capital>Kingston</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>2,808,570</populacao>
+		<dominio>.jm</dominio>
+		<crescimentoPopulacao>0.7%</crescimentoPopulacao>
+		<cidadesFamosas>KINGSTON (capital) 571,000</cidadesFamosas>
+		<idiomasOf>English, patois English</idiomasOf>
+	</pais>
+	<pais iso="ES">
+		<nome>Spain</nome>
+		<capital>Madrid</capital>
+		<area>&lt;br/&gt;</area>
+		<moeda>N/A</moeda>
+		<populacao>50,015,792</populacao>
+		<dominio>N/A</dominio>
+		<crescimentoPopulacao>0.73%</crescimentoPopulacao>
+		<cidadesFamosas>MADRID (capital) 6.574 million; Barcelona 5.57 million; Valencia 797,000</cidadesFamosas>
+		<idiomasOf>Castilian Spanish (official) 74%, Catalan 17%, Galician 7%, and Basque 2%&lt;br/&gt;&#xD;
+&lt;br/&gt;&#xD;
+note: Catalan is official in Catalonia, the Balearic Islands, and the Valencian Community (where it is known as Valencian); in the northwest corner of Catalonia (Vall d'Aran), Aranese is official along with Catalan; Galician is official in Galicia; Basque is official in the Basque Country</idiomasOf>
+	</pais>
+</factos>

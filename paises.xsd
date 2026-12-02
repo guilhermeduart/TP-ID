@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="paises">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="pais" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="pais">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="nome"/>
+				<xs:element ref="presidente"/>
+				<xs:element ref="bandeira"/>
+				<xs:element ref="hino"/>
+			</xs:sequence>
+			<xs:attribute name="iso" type="xs:string" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nome" type="xs:string"/>
+
+	<xs:element name="presidente" type="xs:string"/>
+	
+	<xs:element name="bandeira" type="xs:string"/>
+	
+	<xs:element name="hino" type="xs:string"/>
+</xs:schema>
